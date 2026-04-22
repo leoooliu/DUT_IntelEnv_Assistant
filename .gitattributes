@@ -1,0 +1,1 @@
+DUT_IntelEnv_Assistant_1.12.1.exe filter=lfs diff=lfs merge=lfs -text
